@@ -3,13 +3,14 @@
 Texture packs for [Rosegold Viewer](https://github.com/RosegoldMC/rosegold-viewer). The viewer loads them from jsDelivr by tag, so the browser caches them and bots need no setup:
 
 ```
-https://cdn.jsdelivr.net/gh/RosegoldMC/rosegold-viewer-packs@v1/<protocol>/<pack>/atlas.png
+https://cdn.jsdelivr.net/gh/RosegoldMC/rosegold-viewer-packs@v4/<protocol>/<pack>/atlas.png
 ```
 
 | Protocol | Minecraft | Packs |
 |---|---|---|
 | 775 | 26.1 – 26.1.2 | `vanilla`, `ocd` |
 | 777 | 26.3 | `vanilla`, `ocd` |
+| 778 | 26.4 | `vanilla`, `ocd` |
 
 Each pack holds `atlas.json`, `atlas.png`, `entities.json`, `entities.png` and `gui/*.png`. `manifest.json` lists the SHA-256 of every file and of the inputs used to build them. The viewer checks those hashes before using a file.
 
@@ -24,7 +25,7 @@ crystal run tools/build-pack.cr -- 26.3.jar ./777/vanilla
 crystal run tools/build-pack.cr -- 26.3.jar ./777/ocd --resource-pack rE-oCd-1217.zip
 ```
 
-Use `26.1.2.jar` for protocol 775. Compare the input hashes in `manifest.json` before rebuilding.
+Use `26.1.2.jar` for protocol 775 and `26.4.jar` for protocol 778. Compare the input hashes in `manifest.json` before rebuilding.
 
 ## Credits
 
